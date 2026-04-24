@@ -1,1 +1,3 @@
-you need install the streamlit library in your python.
+pip3 install streamlit (para baixar) 
+
+python -m streamlit run app.py (para rodar)
