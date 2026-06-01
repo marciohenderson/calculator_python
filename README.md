@@ -1,3 +1,3 @@
-pip3 install streamlit (para baixar) 
+pip3 install streamlit (for download) 
 
-python -m streamlit run app.py (para rodar)
+python -m streamlit run app.py (for run)
